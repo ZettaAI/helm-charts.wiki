@@ -96,7 +96,7 @@ The new table can be viewed at [Annotation Engine portal](https://api.zetta.ai/w
 
 #### EMAnnotation Schemas:
 
-[Schema portal](https://dev.zetta.ai/wclee/schema/views/).
+[Schema portal](https://api.zetta.ai/wclee/schema/views/).
 
 ```
 example_schema = client.schema.schema_definition('microns_func_coreg')

@@ -1,4 +1,4 @@
-### Annotation Framework Client | [Documentation](https://annotationframeworkclient.readthedocs.io/en/latest/)
+### Using the client | [Documentation](https://annotationframeworkclient.readthedocs.io/en/latest/)
 
 The following is adapted from [FrameworkClientExamples](https://github.com/seung-lab/AnnotationFrameworkClient/blob/master/FrameworkClientExamples.ipynb).
 
@@ -23,7 +23,7 @@ For invalidating all existing tokens (for security), visit https://api.zetta.ai/
 from annotationframeworkclient import FrameworkClient
 
 auth_token = "<your_token>"
-datastack_name = 'vnc_v0'
+datastack_name = 'vnc_v0' # from https://api.zetta.ai/wclee/info/
 
 client = FrameworkClient(
     datastack_name,
